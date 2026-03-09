@@ -1,2 +1,2 @@
-# Practicaa
+# Practica
 Proyecto de práctica website
